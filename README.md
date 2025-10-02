@@ -48,7 +48,5 @@ This project demonstrates time series forecasting of hourly electricity consumpt
   - Boxplots showing electricity usage by hour and month
   - Feature importance bar chart
 
----
 
-## 📁 Project Structure
 
